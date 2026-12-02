@@ -15,7 +15,7 @@
 
 | Project | Stack | What it does |
 |---|---|---|
-| [**Workforce Administration Portal**](https://github.com/adarshchandran320/REPO-NAME) | Django REST Framework, React.js, MySQL/SQLite, JWT, Bootstrap | Users, Employees, Projects and Departments modules with CRUD, JWT auth and automated unit tests |
+| [**Employee Mangement System**](https://github.com/adarshchandran320/REPO-NAME) | Django REST Framework, React.js, MySQL/SQLite, JWT, Bootstrap | Users, Employees, Projects and Departments modules with CRUD, JWT auth and automated unit tests |
 | [**Multi-Speciality Medical Centre Management System**](https://github.com/adarshchandran320/REPO-NAME) | Django REST Framework, React.js, MySQL/SQLite, JWT, Bootstrap | Doctor, Receptionist, Pharmacy and Laboratory modules with REST APIs and React interfaces |
 | [**House Price Prediction**](https://github.com/adarshchandran320/REPO-NAME) | Python, Pandas, NumPy, Matplotlib, Scikit-learn | Regression models evaluated with R², MAE and RMSE |
 | [**Heart Disease Prediction**](https://github.com/adarshchandran320/REPO-NAME) | Python, TensorFlow/Keras | ANN on clinical data evaluated with accuracy, precision, recall and F1-score |
